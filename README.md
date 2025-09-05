@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I'm currently working on an application for analyzing Japanese patent documents.
+
 <!--
 **akihiroshinmori/akihiroshinmori** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
